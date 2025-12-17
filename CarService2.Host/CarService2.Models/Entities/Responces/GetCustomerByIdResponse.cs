@@ -1,12 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace CarService2.Models.Entities.Responces
+﻿namespace CarService2.Models.Entities.Responces
 {
-    internal class GetCustomerByIdResponse
+    public class GetCustomerByIdResponse
     {
+        public int Id { get; set; }
+        public string Name { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
     }
 }

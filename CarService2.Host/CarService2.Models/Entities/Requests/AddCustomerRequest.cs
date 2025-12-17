@@ -1,12 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace CarService2.Models.Entities.Requests
+﻿namespace CarService2.Models.Entities.Requests
 {
-    internal class AddCustomerRequest
+    public class AddCustomerRequest
     {
+        public string Name { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
     }
 }
